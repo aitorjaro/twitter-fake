@@ -1,0 +1,59 @@
+<aside>
+    <app-box-search>
+      
+    </app-box-search>
+    <section class="happend">
+      <div class="titulares">
+        <h3>¿Qué está pasando?</h3>
+        <ng-container *ngFor="let item of this.noticesServices.news">
+          <app-titular [notice]="item"></app-titular>
+
+        </ng-container>
+        
+        
+        <a href="">Mostrar más</a>
+      </div>
+
+    </section>
+
+    <section class="who">
+      <h3>A quién seguir</h3>
+      <div class="box-follow">
+        <div class="user-follow">
+          <img class="logo-user" src="./../assets/logos/userFake.jpg" alt="user fake">
+          <div class="follow-content">
+            <span class="title">Ibai</span><span class="sub-title">@IbaiLlanos</span>
+          </div>
+        </div>
+        <input type="button" class="boton-follow" value="Seguir">
+      </div>
+      <div class="box-follow">
+        <div class="user-follow">
+          <img class="logo-user" src="./../assets/logos/userFake.jpg" alt="user fake">
+          <div class="follow-content">
+            <span class="title">El Hormiguero</span><span class="sub-title">@elhormiguero</span>
+          </div>
+        </div>
+        <input type="button" class="boton-follow" value="Seguir">
+      </div>
+      <div class="box-follow">
+        <div class="user-follow">
+          <img class="logo-user" src="./../assets/logos/userFake.jpg" alt="user fake">
+          <div class="follow-content">
+            <span class="title">La Resistencia por M+</span><span class="sub-title">@LaResistencia</span>
+          </div>
+        </div>
+        <input type="button" class="boton-follow" value="Seguir">
+      </div>
+      <a href="">Mostrar más</a>
+    </section>
+
+
+
+    <footer>
+      <span><a href="">Términos del servicio</a></span><span><a href="">Política de Privacidad</a></span>
+      <span><a href="">Política de cookies</a></span><span><a href="">Accesibilidad</a></span>
+      <span><a href="">Información sobre anuncios</a></span><span><a href="">Más</a></span><br><span><a href="">© 2024, Aitor Gil Gil</a></span>
+    </footer>
+  </aside>
+  

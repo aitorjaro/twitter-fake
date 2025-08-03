@@ -1,0 +1,115 @@
+<nav>
+  <div class="wrapper-nav-boton">
+
+      <div class="logo" (click)="irHome()">
+        <svg viewBox="0 0 300 271" xmlns="http://www.w3.org/2000/svg">
+  <path 
+    d="m236 0h46l-101 115 118 156h-92.6l-72.5-94.8-83 94.8h-46l107-123-113-148h94.9l65.5 86.6zm-16.1 244h25.5l-165-218h-27.4z" 
+    fill="black" />
+</svg>
+
+      </div>
+
+    <ul>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           [routerLink]="[ '/home']">
+          <fa-icon [icon]="faHome"></fa-icon><span>Inicio</span>
+        </a>
+
+      </li>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           [routerLink]="[ '/explore/0']">
+          <fa-icon [icon]="faHastag"></fa-icon><span>Explorar</span>
+        </a>
+
+      </li>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           >
+          <fa-icon [icon]="faBell"></fa-icon><span>Notificaciones</span>
+        </a>
+
+      </li>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           >
+          <fa-icon [icon]="faEnvelope"></fa-icon><span>Mensajes</span>
+        </a>
+
+      </li>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           >
+          <fa-icon [icon]="faBookmark"></fa-icon><span>Marcadores</span>
+        </a>
+
+      </li>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           >
+          <fa-icon [icon]="faBars"></fa-icon><span>Listas</span>
+        </a>
+
+      </li>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           >
+          <fa-icon [icon]="faUser"></fa-icon><span>Perfil</span>
+        </a>
+
+      </li>
+      <li>
+
+        <a routerLinkActive="active-link" 
+           class="optionNav" 
+           >
+          <fa-icon [icon]="faElipsis"></fa-icon><span>Más</span>
+        </a>
+
+      </li>     
+
+    </ul>
+    <div class="wrapper-button-tweet">
+      <input type="button" class="boton" value="Escribir algo...">
+    </div>
+    <div class="pluma-resp">
+      <button class="boton-pluma">
+        <fa-icon [icon]="faFeather"></fa-icon>
+      </button>
+
+    </div>
+
+  </div>
+
+  <div class="box-user">
+    <span>
+      <img src="./../assets/logos/userPequeno.png" alt="logo user">
+    </span>
+    <div class="box-user-content">
+      <div class="user-content">
+        <span class="title">Aitor Gil Gil</span>
+        <span class="sub-title">@aitorgilgil</span>
+      </div>
+
+    </div>
+    <span class="dots">
+      <fa-icon [icon]="faElipsis"></fa-icon>
+    </span>
+  </div>
+</nav>
